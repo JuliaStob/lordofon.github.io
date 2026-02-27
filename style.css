@@ -1,0 +1,200 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black; 
+    color: white;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px 10px;
+}
+
+
+header {
+    background: black;
+    padding: 20px 0;
+    top: 0;
+    border-bottom: 1px solid #222;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: 900;
+    font-size: 1.8rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: grey;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+nav a:hover {
+    color: whitesmoke;
+}
+
+
+.hero img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+}
+
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+}
+
+
+.albums-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.album-card {
+    text-decoration: none;
+    color: inherit;
+    background: #000000;
+    padding: 15px;
+    border: 1px solid #222;
+    text-align: center;
+}
+
+.album-card:hover {
+    border-color: #555;
+    background: #1f1f1f;
+}
+
+.album-card img {
+    width: 270px;  
+    height: 270px; 
+    max-width: 100%; 
+    object-fit: cover; 
+}
+
+.album-card h3 {
+    margin: 10px 0 5px 0;
+    font-size: 1.2rem;
+}
+
+.album-card p {
+    color: grey;
+    margin: 0;
+}
+
+
+.event-list {
+    list-style: none;
+    padding: 0;
+}
+
+.event-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #222;
+}
+
+.event-info span {
+    font-weight: 700;
+    color: #fff;
+    margin-right: 15px;
+    display: inline-block;
+    min-width: 120px;
+}
+
+
+.ticket-btn {
+    background-color: #fff;
+    color: #000;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-weight: 700;
+    font-size: 0.8rem;
+}
+
+.ticket-btn:hover {
+    background-color: whitesmoke;
+}
+
+
+footer {
+    background: #000;
+    text-align: center;
+    padding: 60px 20px;
+    margin-top: 40px;
+}
+
+.socials {
+    margin-bottom: 30px;
+}
+
+.socials a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    transition: 0.3s;
+    opacity: 0.6;
+}
+
+.socials a:hover {
+    opacity: 1;
+}
+
+
+@media (max-width: 800px) {
+    nav {
+        flex-direction: column;
+        justify-content: center; 
+        align-items: center;     
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: row;     
+        justify-content: center;
+        margin-top: 15px;        
+        padding: 0;
+        width: 100%;            
+    }
+    
+    .event-list li {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero img {
+        height: 300px;
+    }
+}
